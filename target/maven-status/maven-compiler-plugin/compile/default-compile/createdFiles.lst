@@ -1,0 +1,9 @@
+com\umc\biblioteca\view\Main.class
+com\umc\biblioteca\model\Livro.class
+com\umc\biblioteca\util\ConexaoDB.class
+com\umc\biblioteca\dao\AlunoDAO.class
+com\umc\biblioteca\controller\BibliotecaController.class
+com\umc\biblioteca\dao\LivroDAO.class
+com\umc\biblioteca\model\Emprestimo.class
+com\umc\biblioteca\dao\EmprestimoDAO.class
+com\umc\biblioteca\model\Aluno.class
